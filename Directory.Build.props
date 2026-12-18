@@ -3,7 +3,8 @@
     <LangVersion>latest</LangVersion>
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
     <AnalysisLevel>latest</AnalysisLevel>
-    <NuGetAudit>false</NuGetAudit>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
     <Authors>Anolition</Authors>
     <Company>Anolition</Company>
     <Product>Kuma Engine + Kearu Pixel Studio</Product>
